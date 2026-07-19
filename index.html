@@ -6,33 +6,39 @@
     <title>Varmilo VA88M - Keyboard Shortcuts</title>
     <style>
         /* CSS Variables for Theming */
+        /* Light Theme (Default) */
         :root {
-            --bg-primary: #ffffff;
-            --bg-secondary: #f5f5f5;
-            --text-primary: #1a1a1a;
-            --text-secondary: #666666;
-            --accent: #10b981;
-            --accent-light: #ecfdf5;
-            --border-color: #e5e7eb;
-            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
-            --shadow-hover: 0 10px 15px rgba(0, 0, 0, 0.15), 0 4px 6px rgba(0, 0, 0, 0.1);
-            --key-bg: #f3f4f6;
-            --key-border: #d1d5db;
+            --bg-primary: #F9F7FF;
+            --bg-secondary: #F3ECFF;
+            --text-primary: #1F1033;
+            --text-secondary: #44337A;
+            --accent: #6D28D9;
+            --accent-light: #EBE0FF;
+            --secondary: #BE185D;
+            --highlight: #0891B2;
+            --border-color: #D8BFD8;
+            --shadow: 0 4px 6px rgba(109, 40, 217, 0.1), 0 2px 4px rgba(109, 40, 217, 0.06);
+            --shadow-hover: 0 10px 15px rgba(109, 40, 217, 0.15), 0 4px 6px rgba(109, 40, 217, 0.1);
+            --key-bg: #EBE0FF;
+            --key-border: #D8BFD8;
         }
 
+        /* Dark Theme */
         @media (prefers-color-scheme: dark) {
             :root {
-                --bg-primary: #1a1a1a;
-                --bg-secondary: #2d2d2d;
-                --text-primary: #ffffff;
-                --text-secondary: #b0b0b0;
-                --accent: #4ade80;
-                --accent-light: #064e3b;
-                --border-color: #404040;
+                --bg-primary: #13111C;
+                --bg-secondary: #1E1B29;
+                --text-primary: #FAF5FF;
+                --text-secondary: #C4B5FD;
+                --accent: #8a4dec;
+                --accent-light: #b9a5f0;
+                --secondary: #EC4899;
+                --highlight: #06B6D4;
+                --border-color: #44337A;
                 --shadow: 0 4px 6px rgba(0, 0, 0, 0.3), 0 2px 4px rgba(0, 0, 0, 0.2);
                 --shadow-hover: 0 10px 15px rgba(0, 0, 0, 0.4), 0 4px 6px rgba(0, 0, 0, 0.3);
-                --key-bg: #2d2d2d;
-                --key-border: #404040;
+                --key-bg: #2A2538;
+                --key-border: #44337A;
             }
         }
 
@@ -366,14 +372,17 @@
         <!-- Table of Contents -->
         <nav class="table-of-contents">
             <div class="toc-title">
-                <span>📑 Quick Navigation</span>
+                <h2>
+                    <span class="section-icon">📑</span>
+                    Quick Navigation
+                </h2>
             </div>
             <ul class="toc-list">
-                <li><a href="#backlight" class="toc-link">💡 Backlight</a></li>
-                <li><a href="#media" class="toc-link">🎵 Media</a></li>
-                <li><a href="#device" class="toc-link">📱 Device</a></li>
-                <li><a href="#remapping" class="toc-link">⚙️ Remapping</a></li>
-                <li><a href="#additional" class="toc-link">ℹ️ Info</a></li>
+                <li><a href="#backlight" class="toc-link">💡 Backlight Controls</a></li>
+                <li><a href="#media" class="toc-link">🎵 Media Controls</a></li>
+                <li><a href="#device" class="toc-link">📱 Device & System Controls</a></li>
+                <li><a href="#os-mode" class="toc-link">🖥️ OS Mode Switching</a></li>
+                <li><a href="#remapping" class="toc-link">⚙️ Key Remapping & Factory Reset</a></li>
             </ul>
         </nav>
 
@@ -407,6 +416,18 @@
                             Decrease backlight brightness, pulses slower
                         </div>
                         <div class="function-result">🌙 Dimmer</div>
+                    </div>
+
+                    <div class="shortcut-card">
+                        <div class="keys-display">
+                            <span class="key modifier">Fn</span>
+                            <span class="plus">+</span>
+                            <span class="key">→ RIGHT</span>
+                        </div>
+                        <div class="shortcut-description">
+                            Switch between pulse or steady backlight modes
+                        </div>
+                        <div class="function-result">🔌 Light switch</div>
                     </div>
                 </div>
             </section>
@@ -516,18 +537,6 @@
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
-                            <span class="key">→ RIGHT</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Disconnect current device and enter pairing mode
-                        </div>
-                        <div class="function-result">🔌 Pairing Mode</div>
-                    </div>
-
-                    <div class="shortcut-card">
-                        <div class="keys-display">
-                            <span class="key modifier">Fn</span>
-                            <span class="plus">+</span>
                             <span class="key">Win</span>
                         </div>
                         <div class="shortcut-description">
@@ -538,11 +547,50 @@
                 </div>
             </section>
 
+            <!-- OS Mode Section -->
+            <section class="section" id="os-mode">
+                <h2 class="section-title">
+                    <span class="section-icon">🖥️</span>
+                    OS Mode Switching
+                </h2>
+                <div class="shortcuts-grid">
+                    <div class="shortcut-card">
+                        <div class="keys-display">
+                            <span class="key modifier">Fn</span>
+                            <span class="plus">+</span>
+                            <span class="key">W</span>
+                        </div>
+                        <div class="shortcut-description">
+                            Switch to Windows mode
+                        </div>
+                        <div class="shortcut-note">
+                            Hold for 3 seconds to activate
+                        </div>
+                        <div class="function-result">🪟 Windows Mode</div>
+                    </div>
+
+                    <div class="shortcut-card">
+                        <div class="keys-display">
+                            <span class="key modifier">Fn</span>
+                            <span class="plus">+</span>
+                            <span class="key">A</span>
+                        </div>
+                        <div class="shortcut-description">
+                            Switch to Mac mode
+                        </div>
+                        <div class="shortcut-note">
+                            Hold for 3 seconds to activate
+                        </div>
+                        <div class="function-result">🍎 Mac Mode</div>
+                    </div>
+                </div>
+            </section>
+
             <!-- Swap & Configuration Section -->
             <section class="section" id="remapping">
                 <h2 class="section-title">
                     <span class="section-icon">⚙️</span>
-                    Key Remapping & Reset
+                    Key Remapping & Factory Reset
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
@@ -593,29 +641,6 @@
                 </div>
             </section>
 
-            <!-- Additional Info Section -->
-            <section class="section" id="additional">
-                <h2 class="section-title">
-                    <span class="section-icon">ℹ️</span>
-                    Additional Information
-                </h2>
-                <div class="shortcuts-grid">
-                    <div class="shortcut-card">
-                        <div class="keys-display">
-                            <span class="key modifier">Fn</span>
-                            <span class="plus">+</span>
-                            <span class="key">Win</span>
-                        </div>
-                        <div class="shortcut-description">
-                            For older models (VA68, VA87, VA108): Swap Ctrl and Capslock
-                        </div>
-                        <div class="shortcut-note">
-                            Hold down for 3 seconds
-                        </div>
-                        <div class="function-result">📟 Legacy Model Support</div>
-                    </div>
-                </div>
-            </section>
         </main>
 
         <footer>
