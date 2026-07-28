@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#F9F7FF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#13111C" media="(prefers-color-scheme: dark)">
     <title>Varmilo VA88M - Keyboard Shortcuts</title>
     <style>
         /* CSS Variables for Theming */
@@ -245,10 +247,21 @@
 
         .toc-list {
             list-style: none;
+            padding-left: 0;
         }
 
-        .toc-list li {
-            margin: 0.5rem 0;
+        .toc-list > li {
+            margin: 0.5rem 0 0.75rem 0;
+        }
+
+        .toc-sublist {
+            list-style: none;
+            margin: 0.35rem 0 0 1rem; /* indent sub-items */
+            padding-left: 0;
+        }
+
+        .toc-sublist li {
+            margin: 0.25rem 0;
         }
 
         .toc-link {
@@ -256,8 +269,15 @@
             color: var(--accent);
             text-decoration: none;
             transition: all 0.3s ease;
+            font-weight: 600;
+            font-size: 0.98rem;
+        }
+
+        /* style for sublist links to visually separate them from section links */
+        .toc-sublist .toc-link {
+            color: var(--text-secondary);
             font-weight: 500;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
         }
 
         .toc-link:hover {
@@ -378,11 +398,47 @@
                 </h2>
             </div>
             <ul class="toc-list">
-                <li><a href="#backlight" class="toc-link">💡 Backlight Controls</a></li>
-                <li><a href="#media" class="toc-link">🎵 Media Controls</a></li>
-                <li><a href="#device" class="toc-link">📱 Device & System Controls</a></li>
-                <li><a href="#os-mode" class="toc-link">🖥️ OS Mode Switching</a></li>
-                <li><a href="#remapping" class="toc-link">⚙️ Key Remapping & Factory Reset</a></li>
+                <li>
+                    <a href="#backlight" class="toc-link">💡 Backlight Controls</a>
+                    <ul class="toc-sublist">
+                        <li><a href="#increase-backlight-brightness" class="toc-link">✨ Increase backlight brightness, pulses faster</a></li>
+                        <li><a href="#decrease-backlight-brightness" class="toc-link">🌙 Decrease backlight brightness, pulses slower</a></li>
+                        <li><a href="#toggle-backlight-mode" class="toc-link">🔌 Switch between pulse or steady backlight modes</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#media" class="toc-link">🎵 Media Controls</a>
+                    <ul class="toc-sublist">
+                        <li><a href="#skip-previous-track" class="toc-link">⏮️ Skip to previous track</a></li>
+                        <li><a href="#play-pause-media" class="toc-link">⏯️ Play or pause current media</a></li>
+                        <li><a href="#skip-next-track" class="toc-link">⏭️ Skip to next track</a></li>
+                        <li><a href="#mute-unmute-audio" class="toc-link">🔇 Mute or unmute audio</a></li>
+                        <li><a href="#increase-volume-level" class="toc-link">🔊 Increase volume level</a></li>
+                        <li><a href="#decrease-volume-level" class="toc-link">🔉 Decrease volume level</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#device" class="toc-link">📱 Device & System Controls</a>
+                    <ul class="toc-sublist">
+                        <li><a href="#application-menu-key" class="toc-link">📋 Trigger the Application Menu Key</a></li>
+                        <li><a href="#win-lock" class="toc-link">🔒 Lock/Unlock the Windows key to prevent accidental presses</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#os-mode" class="toc-link">🖥️ OS Mode Switching</a>
+                    <ul class="toc-sublist">
+                        <li><a href="#switch-windows-mode" class="toc-link">🪟 Switch to Windows mode</a></li>
+                        <li><a href="#switch-mac-mode" class="toc-link">🍎 Switch to Mac mode</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#remapping" class="toc-link">⚙️ Key Remapping & Factory Reset</a>
+                    <ul class="toc-sublist">
+                        <li><a href="#swap-win-fn" class="toc-link">🔄 Swap the left Win key with Fn key</a></li>
+                        <li><a href="#swap-ctrl-capslock" class="toc-link">🔄 Swap the left Ctrl key with Caps Lock</a></li>
+                        <li><a href="#factory-reset" class="toc-link">🔃 Reset the keyboard to factory default settings</a></li>
+                    </ul>
+                </li>
             </ul>
         </nav>
 
@@ -395,37 +451,37 @@
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="increase-backlight-brightness">
+                            Increase backlight brightness, pulses faster
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">↑ UP</span>
                         </div>
-                        <div class="shortcut-description">
-                            Increase backlight brightness, pulses faster
-                        </div>
                         <div class="function-result">✨ Brighter</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="decrease-backlight-brightness">
+                            Decrease backlight brightness, pulses slower
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">↓ DOWN</span>
                         </div>
-                        <div class="shortcut-description">
-                            Decrease backlight brightness, pulses slower
-                        </div>
                         <div class="function-result">🌙 Dimmer</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="toggle-backlight-mode">
+                            Switch between pulse or steady backlight modes
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">→ RIGHT</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Switch between pulse or steady backlight modes
                         </div>
                         <div class="function-result">🔌 Light switch</div>
                     </div>
@@ -440,73 +496,73 @@
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="skip-previous-track">
+                            Skip to previous track
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F7</span>
                         </div>
-                        <div class="shortcut-description">
-                            Skip to previous track
-                        </div>
                         <div class="function-result">⏮️ Previous</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="play-pause-media">
+                            Play or pause current media
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F8</span>
                         </div>
-                        <div class="shortcut-description">
-                            Play or pause current media
-                        </div>
                         <div class="function-result">⏯️ Play/Pause</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="skip-next-track">
+                            Skip to next track
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F9</span>
                         </div>
-                        <div class="shortcut-description">
-                            Skip to next track
-                        </div>
                         <div class="function-result">⏭️ Next</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="mute-unmute-audio">
+                            Mute or unmute audio
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F10</span>
                         </div>
-                        <div class="shortcut-description">
-                            Mute or unmute audio
-                        </div>
                         <div class="function-result">🔇 Mute</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="increase-volume-level">
+                            Increase volume level
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F11</span>
                         </div>
-                        <div class="shortcut-description">
-                            Increase volume level
-                        </div>
                         <div class="function-result">🔊 Volume Up</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="decrease-volume-level">
+                            Decrease volume level
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">F12</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Decrease volume level
                         </div>
                         <div class="function-result">🔉 Volume Down</div>
                     </div>
@@ -521,26 +577,26 @@
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="application-menu-key">
+                            Trigger the Application Menu Key
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">Ctrl</span>
                             <span style="color: var(--text-secondary);">(Right)</span>
                         </div>
-                        <div class="shortcut-description">
-                            Trigger the Application Menu Key
-                        </div>
                         <div class="function-result">📋 Application Key</div>
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="win-lock">
+                            Lock/Unlock the Windows key to prevent accidental presses
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">Win</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Lock/Unlock the Windows key to prevent accidental presses
                         </div>
                         <div class="function-result">🔒 Win Lock</div>
                     </div>
@@ -555,13 +611,13 @@
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="switch-windows-mode">
+                            Switch to Windows mode
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">W</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Switch to Windows mode
                         </div>
                         <div class="shortcut-note">
                             Hold for 3 seconds to activate
@@ -570,13 +626,13 @@
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="switch-mac-mode">
+                            Switch to Mac mode
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">A</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Switch to Mac mode
                         </div>
                         <div class="shortcut-note">
                             Hold for 3 seconds to activate
@@ -594,13 +650,13 @@
                 </h2>
                 <div class="shortcuts-grid">
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="swap-win-fn">
+                            Swap the left Win key with Fn key
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">Win</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Swap the left Win key with Fn key
                         </div>
                         <div class="shortcut-note">
                             Hold for 3 seconds to activate
@@ -609,14 +665,14 @@
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="swap-ctrl-capslock">
+                            Swap the left Ctrl key with Caps Lock
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">Ctrl</span>
                             <span style="color: var(--text-secondary);">(Left)</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Swap the left Ctrl key with Caps Lock
                         </div>
                         <div class="shortcut-note">
                             Hold for 3 seconds to activate
@@ -625,13 +681,13 @@
                     </div>
 
                     <div class="shortcut-card">
+                        <div class="shortcut-description" id="factory-reset">
+                            Reset the keyboard to factory default settings
+                        </div>
                         <div class="keys-display">
                             <span class="key modifier">Fn</span>
                             <span class="plus">+</span>
                             <span class="key">Esc</span>
-                        </div>
-                        <div class="shortcut-description">
-                            Reset the keyboard to factory default settings
                         </div>
                         <div class="shortcut-note">
                             Hold for 4 seconds to activate
